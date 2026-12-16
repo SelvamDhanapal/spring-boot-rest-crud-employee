@@ -21,7 +21,7 @@ public class EmployeeServiceImpl implements EmployeeService {
     @Override
     public List<Employee> findAll() {
         // Implementation of the method to retrieve all employees
-        return employeeRepository.findAll(); // Return the list of all employees
+        return employeeRepository.findAllByOrderByLastNameAsc(); // Return the list of all employees
     }
 
     @Override
